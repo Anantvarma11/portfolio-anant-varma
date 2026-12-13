@@ -120,7 +120,7 @@ const Overlay = () => {
 
             <div>
               <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>AI/ML Engineer Intern</h3>
-              <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>DataObserve &bull; Feb 2026 – Apr 2026 &bull; Houston, TX (Remote)</h4>
+              <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>DataObserve &bull; Feb 2026 – Apr 2026, Oct 2026 – Dec 2026 &bull; Houston, TX (Remote)</h4>
               <ul className="elegant-list">
                 <li>Architected an AI agent ecosystem managing frontend, database, and API layers, reducing ML pipeline failure rate by ~30% through systematic edge-case testing covering 15+ failure scenarios.</li>
                 <li>Engineered algorithmic trading logic in a multi-agent LLM/SLM framework; improved signal accuracy by 15% by integrating multi-layer noise filtration with a centralized data source-of-truth.</li>
