@@ -107,13 +107,16 @@ const Overlay = () => {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '3rem', maxWidth: '800px' }}>
 
             <div>
-              <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>AI/ML Engineer Intern</h3>
+              <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>
+                Full Stack Developer Intern{' '}
+                <span className="project-stack" style={{ marginLeft: '0.6rem', fontSize: '0.75rem', verticalAlign: 'middle', border: '1px solid var(--accent)', borderRadius: '999px', padding: '0.1rem 0.6rem' }}>AI &bull; Cybersecurity</span>
+              </h3>
               <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>DataObserve &bull; Oct 2026 – Dec 2026 &bull; Houston, TX (Remote)</h4>
               <ul className="elegant-list">
-                <li>Built DO SAFE, an enterprise cyber-risk platform, from zero to v1 by bringing open-source security tools together into one multi-tenant product on FastAPI (Python), React, TypeScript, PostgreSQL, Redis and Docker Compose. It maps an organisation's assets, business services and crown jewels and ranks vulnerabilities by business impact.</li>
-                <li>CTEM (continuous threat exposure management): secured the integrated engine with signed OIDC tokens and mutual TLS; built scanner imports with deduplication, KEV and EPSS-based prioritisation with a "why this rank" explanation, and connectors that pull findings from an organisation's existing security tools.</li>
-                <li>TPRM (third-party risk management): compared open-source TPRM tools on features and licences and built a multi-tenant Python/FastAPI engine on PostgreSQL, covering vendor onboarding, assessments through a vendor portal, remediation, contracts and offboarding.</li>
-                <li>Enforced tenant isolation, role-based access, two-person approval for risk acceptance and an audit trail on every change, backed by pytest, vitest and browser test suites.</li>
+                <li>Built DO SAFE, an enterprise cyber-risk platform, from zero to v1 by bringing open-source security tools together into one multi-tenant product on FastAPI (Python), React, TypeScript, PostgreSQL, Redis and Docker. It maps an organisation's assets, business services and crown jewels and ranks vulnerabilities by business impact.</li>
+                <li>CTEM (continuous threat exposure management): built scanner imports with deduplication, risk-based prioritisation with a "why this rank" explanation, and connectors that pull findings from cloud and vulnerability scanners.</li>
+                <li>TPRM (third-party risk management): built the first phase of a multi-tenant vendor risk engine covering vendor onboarding, assessments through a vendor portal, remediation, contracts and offboarding.</li>
+                <li>Enforced tenant isolation, role-based access, two-person approval for risk acceptance and an audit trail on every change, backed by automated unit and browser tests.</li>
                 <li>Helped migrate a live multi-agent backend from Langflow to LangGraph, built Chambers (users tag a specialist agent for an answer grounded in the shared conversation), and presented prototypes and pilots directly to clients.</li>
               </ul>
             </div>
