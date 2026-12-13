@@ -253,14 +253,6 @@ const Overlay = () => {
             <div className="project-stack">Python &bull; LangGraph &bull; Claude/GPT &bull; Nmap &bull; Docker</div>
           </div>
 
-          <div className="project-block flagship">
-            <h3>Data-Medic (Ideation)</h3>
-            <p style={{ maxWidth: '800px', fontSize: '1.1rem', color: '#ccc' }}>
-              An adaptive, LLM-powered data engineering co-pilot orchestrator that autonomously detects pipeline failures and schema drift, diagnosing root causes and deploying fixes via dbt/Airflow.
-            </p>
-            <div className="project-stack">Python &bull; dbt &bull; Airflow &bull; Neo4j &bull; LLM</div>
-          </div>
-
           <div className="project-block">
             <h3>Pairwise AI</h3>
             <p>Next.js/TypeScript multi-agent system that turns public profiles into evidence-grounded persona agents and runs simulated conversations between them. A critic agent filters ungrounded claims, a grounding judge audits each conversation for hallucinations, and pairs are ranked by z-score-normalised blended scores. Supports Cerebras and OpenRouter with a deterministic fallback, covered by 41 tests.</p>
@@ -274,12 +266,6 @@ const Overlay = () => {
             <h3>AI Support Desk</h3>
             <p>Full-stack AI support platform: a Gemini 2.5 Flash assistant chats with users, classifies each issue's severity, auto-tags it, and opens a Zammad ticket through its REST API when a human is needed. Includes a webhook API, live health monitoring, and Docker Compose deployment.</p>
             <div className="project-stack">FastAPI &bull; Gemini 2.5 Flash &bull; Zammad &bull; React &bull; Docker</div>
-          </div>
-
-          <div className="project-block">
-            <h3>Personalized Mental Health AI (Ideation)</h3>
-            <p>Generative AI support system offering emotion-aware empathetic responses, mood tracking, and adaptive privacy-first coping strategies for personalized mental health care.</p>
-            <div className="project-stack">Generative AI &bull; LLM &bull; Privacy-First</div>
           </div>
 
           <div className="project-block">
