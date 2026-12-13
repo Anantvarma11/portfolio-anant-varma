@@ -48,7 +48,7 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 2. ABOUT */}
       <section className="section about-section" id="about">
@@ -63,13 +63,13 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 3. SKILLS */}
       <section className="section skills-section" id="skills">
-        <div className="fade-in-text glass-card" style={{ marginLeft: 'auto', maxWidth: '600px' }}>
+        <div className="fade-in-text glass-card" style={{ marginLeft: 'auto', maxWidth: '900px' }}>
           <h2 className="title-display">Technical Skills</h2>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', textAlign: 'right' }}>
+          <div className="compact-grid skills-grid" style={{ textAlign: 'right' }}>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>AI / ML</h4>
               <p style={{ margin: 0, fontSize: '0.9rem' }}>LangGraph, Google ADK, Multi-Agent Systems, RAG, Vector Databases, Embeddings, Prompt Engineering, PyTorch, TensorFlow, NLP, Agentic AI, n8n</p>
@@ -98,13 +98,13 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 4. EXPERIENCE */}
       <section className="section timeline-section" id="experience" style={{ alignItems: 'flex-start', paddingLeft: '5vw' }}>
         <div className="fade-in-text glass-card">
           <h2 className="title-display">Experience</h2>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '3rem', maxWidth: '800px' }}>
+          <div className="experience-list">
 
             <div>
               <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>
@@ -165,14 +165,14 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* EDUCATION & PUBLICATIONS */}
       <section className="section about-section" id="education" style={{ alignItems: 'flex-start', paddingLeft: '5vw' }}>
-        <div className="fade-in-text glass-card" style={{ maxWidth: '800px' }}>
+        <div className="fade-in-text glass-card" style={{ maxWidth: '1000px' }}>
           <h2 className="title-display">Education & Publications</h2>
-
-          <div style={{ marginBottom: '2.5rem' }}>
+          <div className="compact-grid">
+          <div>
             <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>B.Tech CSE — Cybersecurity Specialization</h3>
             <h4 style={{ color: 'var(--accent)', fontWeight: 'normal' }}>VIT Bhopal University &bull; 2023–2027</h4>
           </div>
@@ -184,19 +184,20 @@ const Overlay = () => {
               Presented paper entitled: <strong>"IoT-Enabled Stress Monitoring Using a Hybrid Ensemble Learning and 1D-CNN for Continuous Health Tracking"</strong>.
             </p>
           </div>
+          </div>
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* HACKATHONS */}
       <section className="section skills-section" id="hackathons" style={{ alignItems: 'flex-end', paddingRight: '5vw' }}>
-        <div className="fade-in-text glass-card" style={{ maxWidth: '800px', textAlign: 'right' }}>
+        <div className="fade-in-text glass-card" style={{ maxWidth: '1100px', textAlign: 'right' }}>
           <h2 className="title-display">Hackathons & Awards</h2>
-
-          <div style={{ marginBottom: '2.5rem' }}>
+          <div className="compact-grid" style={{ textAlign: 'left' }}>
+          <div>
             <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>Johns Hopkins Health Hackathon</h3>
-            <ul className="elegant-list" style={{ textAlign: 'left', direction: 'ltr', display: 'inline-block' }}>
+            <ul className="elegant-list" style={{ textAlign: 'left', direction: 'ltr' }}>
               <li>Built a low-cost IoT-enabled heart rate monitoring solution using PPG sensors and ESP32.</li>
               <li>Integrated real-time alert system with web/mobile dashboards for abnormal readings using Wi-Fi/Bluetooth communication.</li>
               <li>Developed in C++ (Arduino IDE), focusing on cost-efficiency and remote monitoring for resource-limited environments.</li>
@@ -205,22 +206,23 @@ const Overlay = () => {
 
           <div>
             <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>MP Police Hackathon</h3>
-            <ul className="elegant-list" style={{ textAlign: 'left', direction: 'ltr', display: 'inline-block' }}>
+            <ul className="elegant-list" style={{ textAlign: 'left', direction: 'ltr' }}>
               <li>Created a Gamified Traffic Awareness & Reward System using Unity & Firebase.</li>
               <li>Designed interactive traffic scenarios and quizzes, incentivized via points-to-cash rewards using wallet/coupon APIs.</li>
               <li>Enhanced public engagement with traffic safety, making rule-learning interactive and rewarding.</li>
             </ul>
           </div>
         </div>
+        </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* CERTIFICATIONS */}
       <section className="section about-section" id="certifications" style={{ alignItems: 'flex-start', paddingLeft: '5vw' }}>
         <div className="fade-in-text glass-card">
           <h2 className="title-display">Certifications</h2>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+          <div className="compact-grid cert-grid">
             <a href="https://www.credly.com/badges/89594f5c-ba29-406f-be22-d17fb3f80bac" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.2rem' }}>Credly Verified Certification ↗</a>
             <a href="https://coursera.org/share/4656ab70de6950e9dc2c64af820ff646" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.2rem' }}>Coursera Verified Certification ↗</a>
             <a href="https://coursera.org/share/a96d1abd30d749283aa6827e2a7fe3cf" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.2rem' }}>Coursera Verified Certification ↗</a>
@@ -229,16 +231,17 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 5. PROJECTS */}
       <section className="section projects-section" id="projects">
-        <div className="fade-in-text glass-card">
+        <div className="fade-in-text glass-card wide-card">
           <h2 className="title-display" style={{ marginBottom: '2rem' }}>Key Projects</h2>
+          <div className="projects-grid">
 
           <div className="project-block flagship">
             <h3>Atlas Hotels</h3>
-            <p style={{ maxWidth: '800px', fontSize: '1.1rem', color: '#ccc' }}>
+            <p style={{ color: '#ccc' }}>
               Entity-resolution pipeline that merges duplicate hotel and room records from multiple supplier feeds into one canonical layer with source provenance and match confidence. Uses FastEmbed embeddings with geo-filtered candidate search, weighted scoring with guard-rails, one-to-one graph matching in NetworkX, and a narrow, cached LLM pass only for ambiguous pairs. Served through a read-only FastAPI API and a React/TypeScript UI, backed by 46 tests.
             </p>
             <div className="project-stack">Python &bull; FastAPI &bull; FastEmbed &bull; NetworkX &bull; React &bull; TypeScript &bull; Docker</div>
@@ -250,7 +253,7 @@ const Overlay = () => {
 
           <div className="project-block flagship">
             <h3>Sentinel-X</h3>
-            <p style={{ maxWidth: '800px', fontSize: '1.1rem', color: '#ccc' }}>
+            <p style={{ color: '#ccc' }}>
               Engineered a local-first cybersecurity platform integrating a 6-agent AI system with real-world security tools (Nmap, ClamAV, YARA), packaged as an open-source Python library. Built a multi-provider LLM layer with streaming, session memory, and provider failover.
             </p>
             <div className="project-stack">Python &bull; LangGraph &bull; Claude/GPT &bull; Nmap &bull; Docker</div>
@@ -322,17 +325,18 @@ const Overlay = () => {
           </div>
 
         </div>
+        </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 6. PATENTS & IP */}
       <section className="section timeline-section" id="patents" style={{ alignItems: 'flex-end', paddingRight: '5vw' }}>
-        <div className="fade-in-text glass-card">
+        <div className="fade-in-text glass-card wide-card">
           <h2 className="title-display">Patents & Intellectual Property</h2>
           <p style={{ color: 'var(--text-muted)', marginBottom: '2rem' }}>Co-inventor on 2 granted patents (India) and 4 registered designs (UK & India):</p>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem', maxWidth: '800px', textAlign: 'right' }}>
+          <div className="compact-grid patents-grid" style={{ textAlign: 'right' }}>
             <div>
               <h4 style={{ color: '#fff', fontSize: '1.1rem' }}>An Intelligent Security-Aware 6G-Enabled IoT Architecture Using Machine Learning for Cloud-Based Smart Cities</h4>
               <div style={{ color: 'var(--accent)', fontSize: '0.8rem', marginBottom: '0.5rem' }}>Utility Patent (India) &bull; Published Mar 2026 (App No. 202631008090 A)</div>
@@ -366,7 +370,7 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 7. CONTACT */}
       <section className="section contact-section" id="contact">
