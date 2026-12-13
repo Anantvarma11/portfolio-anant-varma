@@ -55,10 +55,10 @@ const Overlay = () => {
         <div className="fade-in-text glass-card" style={{ maxWidth: '700px' }}>
           <h2 className="title-display">Professional Summary</h2>
           <p>
-            Final year B.Tech Cybersecurity student with 9+ months of industry experience architecting multi-agent AI systems and LLM-powered platforms across two U.S. remote internships.
+            Final year B.Tech Cybersecurity student with 9+ months of industry experience architecting multi-agent AI systems and LLM-powered platforms across three remote AI/ML internships, two of them with U.S. companies.
           </p>
           <p>
-            Co-inventor on 6 granted patents and registered designs (India & UK) across AI, IoT, and cybersecurity. Published an open-source Python security toolkit to PyPI. Seeking an AI/ML internship to apply hands-on skills in agentic workflows, RAG pipelines, and production-grade generative AI engineering.
+            Co-inventor on 6 granted patents and registered designs (India & UK) across AI, IoT, and cybersecurity. Built Sentinel-X, an open-source multi-agent Python security toolkit. Seeking an AI/ML internship to apply hands-on skills in agentic workflows, RAG pipelines, and production-grade generative AI engineering.
           </p>
         </div>
       </section>
@@ -110,11 +110,11 @@ const Overlay = () => {
               <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>Founding AI Engineer Intern</h3>
               <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>Unimind &bull; Jun 2026 – Aug 2026 &bull; Remote</h4>
               <ul className="elegant-list">
-                <li>Founding engineering team member contributing to the development of Arka, an AI-powered call fraud detection platform.</li>
-                <li>Building scalable backend services with Python, FastAPI, WebSockets, Redis, PostgreSQL, and Docker.</li>
-                <li>Developing AI pipelines using Gemini LLM, Llama, Groq Whisper STT, Sarvam, ElevenLabs TTS, and Qdrant.</li>
-                <li>Implementing fraud detection, intent analysis, semantic search, and risk scoring for real-time voice applications.</li>
-                <li>Collaborating closely with the founding team to design, build, and iterate on core product features.</li>
+                <li>Founding engineering team member who contributed to the development of Arka, an AI-powered call fraud detection platform.</li>
+                <li>Built scalable backend services with Python, FastAPI, WebSockets, Redis, PostgreSQL, and Docker.</li>
+                <li>Developed AI pipelines using Gemini LLM, Llama, Groq Whisper STT, Sarvam, ElevenLabs TTS, and Qdrant.</li>
+                <li>Implemented fraud detection, intent analysis, semantic search, and risk scoring for real-time voice applications.</li>
+                <li>Collaborated closely with the founding team to design, build, and iterate on core product features.</li>
               </ul>
             </div>
 
@@ -222,9 +222,21 @@ const Overlay = () => {
           <h2 className="title-display" style={{ marginBottom: '2rem' }}>Key Projects</h2>
 
           <div className="project-block flagship">
+            <h3>Atlas Hotels</h3>
+            <p style={{ maxWidth: '800px', fontSize: '1.1rem', color: '#ccc' }}>
+              Entity-resolution pipeline that merges duplicate hotel and room records from multiple supplier feeds into one canonical layer with source provenance and match confidence. Uses FastEmbed embeddings with geo-filtered candidate search, weighted scoring with guard-rails, one-to-one graph matching in NetworkX, and a narrow, cached LLM pass only for ambiguous pairs. Served through a read-only FastAPI API and a React/TypeScript UI, backed by 46 tests.
+            </p>
+            <div className="project-stack">Python &bull; FastAPI &bull; FastEmbed &bull; NetworkX &bull; React &bull; TypeScript &bull; Docker</div>
+            <div style={{ display: 'flex', gap: '1.5rem', marginTop: '0.8rem', fontSize: '0.95rem' }}>
+              <a href="https://atlas-hotels.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+              <a href="https://github.com/Anantvarma11/atlas-hotels" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </div>
+
+          <div className="project-block flagship">
             <h3>Sentinel-X</h3>
             <p style={{ maxWidth: '800px', fontSize: '1.1rem', color: '#ccc' }}>
-              Engineered a local-first cybersecurity platform integrating a 6-agent AI system with real-world security tools (Nmap, ClamAV, YARA); packaged and published as an open-source Python library on PyPI. Built a multi-provider LLM layer with streaming, session memory, and provider failover.
+              Engineered a local-first cybersecurity platform integrating a 6-agent AI system with real-world security tools (Nmap, ClamAV, YARA), packaged as an open-source Python library. Built a multi-provider LLM layer with streaming, session memory, and provider failover.
             </p>
             <div className="project-stack">Python &bull; LangGraph &bull; Claude/GPT &bull; Nmap &bull; Docker</div>
           </div>
@@ -238,9 +250,18 @@ const Overlay = () => {
           </div>
 
           <div className="project-block">
+            <h3>Pairwise AI</h3>
+            <p>Next.js/TypeScript multi-agent system that turns public profiles into evidence-grounded persona agents and runs simulated conversations between them. A critic agent filters ungrounded claims, a grounding judge audits each conversation for hallucinations, and pairs are ranked by z-score-normalised blended scores. Supports Cerebras and OpenRouter with a deterministic fallback, covered by 41 tests.</p>
+            <div className="project-stack">Next.js &bull; TypeScript &bull; Multi-Agent LLM &bull; Cerebras &bull; OpenRouter &bull; Vitest</div>
+            <div style={{ marginTop: '0.8rem', fontSize: '0.95rem' }}>
+              <a href="https://github.com/Anantvarma11/assignment-ai-intern" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </div>
+
+          <div className="project-block">
             <h3>AI Support Desk</h3>
-            <p>End-to-End Enterprise Support Desk System with automated ticket classification, vector retrieval for past resolutions, and multi-agent routing workflows.</p>
-            <div className="project-stack">FastAPI &bull; OpenAI &bull; LangChain &bull; Qdrant &bull; React</div>
+            <p>Full-stack AI support platform: a Gemini 2.5 Flash assistant chats with users, classifies each issue's severity, auto-tags it, and opens a Zammad ticket through its REST API when a human is needed. Includes a webhook API, live health monitoring, and Docker Compose deployment.</p>
+            <div className="project-stack">FastAPI &bull; Gemini 2.5 Flash &bull; Zammad &bull; React &bull; Docker</div>
           </div>
 
           <div className="project-block">
