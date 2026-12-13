@@ -72,7 +72,11 @@ const Overlay = () => {
           <div className="compact-grid skills-grid" style={{ textAlign: 'right' }}>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>AI / ML</h4>
-              <p style={{ margin: 0, fontSize: '0.9rem' }}>LangGraph, Google ADK, Multi-Agent Systems, RAG, Vector Databases, Embeddings, Prompt Engineering, PyTorch, TensorFlow, NLP, Agentic AI, n8n</p>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>LangGraph, Langflow, Google ADK, Multi-Agent Systems, RAG, Vector Databases, Embeddings, Prompt Engineering, PyTorch, TensorFlow, NLP, Agentic AI, n8n</p>
+            </div>
+            <div>
+              <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>LLMs</h4>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>Gemini, Claude, OpenAI GPT, Llama, Groq</p>
             </div>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Languages</h4>
@@ -80,11 +84,11 @@ const Overlay = () => {
             </div>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Frameworks</h4>
-              <p style={{ margin: 0, fontSize: '0.9rem' }}>FastAPI, React, Next.js 14/15, Express.js, Dash, Plotly, TailwindCSS</p>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>FastAPI, React, Next.js, Express.js, Dash, Plotly, TailwindCSS</p>
             </div>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Databases</h4>
-              <p style={{ margin: 0, fontSize: '0.9rem' }}>PostgreSQL, SQLite, Redis, Elasticsearch, Firebase, AstraDB (Vector DB), Prisma ORM</p>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>PostgreSQL, SQLite, Redis, Qdrant (Vector DB), AstraDB (Vector DB), Elasticsearch, Firebase, Prisma ORM</p>
             </div>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>DevOps</h4>
@@ -93,6 +97,10 @@ const Overlay = () => {
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Cybersecurity</h4>
               <p style={{ margin: 0, fontSize: '0.9rem' }}>Nmap, ClamAV, YARA, Burp Suite, Metasploit, Scapy</p>
+            </div>
+            <div>
+              <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Testing</h4>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>pytest, Vitest</p>
             </div>
           </div>
         </div>
