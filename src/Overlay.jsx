@@ -55,7 +55,7 @@ const Overlay = () => {
         <div className="fade-in-text glass-card" style={{ maxWidth: '700px' }}>
           <h2 className="title-display">Professional Summary</h2>
           <p>
-            Final year B.Tech Cybersecurity student with 9+ months of industry experience architecting multi-agent AI systems and LLM-powered platforms across three remote AI/ML internships, two of them with U.S. companies.
+            Final year B.Tech Cybersecurity student with about one year of industry experience architecting multi-agent AI systems and LLM-powered platforms across three remote AI/ML internships, two of them with U.S. companies.
           </p>
           <p>
             Co-inventor on 6 granted patents and registered designs (India & UK) across AI, IoT, and cybersecurity. Built Sentinel-X, an open-source multi-agent Python security toolkit. Seeking an AI/ML internship to apply hands-on skills in agentic workflows, RAG pipelines, and production-grade generative AI engineering.
@@ -107,6 +107,18 @@ const Overlay = () => {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '3rem', maxWidth: '800px' }}>
 
             <div>
+              <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>AI/ML Engineer Intern</h3>
+              <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>DataObserve &bull; Oct 2026 – Dec 2026 &bull; Houston, TX (Remote)</h4>
+              <ul className="elegant-list">
+                <li>Built DO SAFE, an enterprise cyber-risk platform, from zero to v1 by integrating open-source security engines into one multi-tenant product on FastAPI (Python), React, TypeScript, Vite, Zustand, PostgreSQL, Redis and Docker Compose. It maps an organisation's assets, business services and crown jewels and ranks vulnerabilities by business impact.</li>
+                <li>CTEM (continuous threat exposure management): integrated a fork of OpenCTEM (Go, GPL-3.0) behind DO SAFE using signed OIDC tokens and mutual TLS; built scanner imports with deduplication, KEV and EPSS-based prioritisation with a "why this rank" explanation, and pull connectors for Tenable, Wiz, AWS Security Hub and DefectDojo.</li>
+                <li>TPRM (third-party risk management): compared open-source TPRM tools on features and licences, chose LT-VRM (MIT) and ported its PHP/MySQL logic into a multi-tenant Python/FastAPI engine on PostgreSQL, covering vendor onboarding, assessments through a vendor portal, remediation, contracts and offboarding.</li>
+                <li>Enforced tenant isolation, role-based access, two-person approval for risk acceptance and an audit trail on every change, backed by pytest, vitest and browser test suites.</li>
+                <li>Helped migrate a live multi-agent backend from Langflow to LangGraph, built Chambers (users tag a specialist agent for an answer grounded in the shared conversation), and presented prototypes and pilots directly to clients.</li>
+              </ul>
+            </div>
+
+            <div>
               <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>Founding AI Engineer Intern</h3>
               <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>Unimind &bull; Jun 2026 – Aug 2026 &bull; Remote</h4>
               <ul className="elegant-list">
@@ -120,7 +132,7 @@ const Overlay = () => {
 
             <div>
               <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>AI/ML Engineer Intern</h3>
-              <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>DataObserve &bull; Feb 2026 – Apr 2026, Oct 2026 – Dec 2026 &bull; Houston, TX (Remote)</h4>
+              <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>DataObserve &bull; Feb 2026 – Apr 2026 &bull; Houston, TX (Remote)</h4>
               <ul className="elegant-list">
                 <li>Architected an AI agent ecosystem managing frontend, database, and API layers, reducing ML pipeline failure rate by ~30% through systematic edge-case testing covering 15+ failure scenarios.</li>
                 <li>Engineered algorithmic trading logic in a multi-agent LLM/SLM framework; improved signal accuracy by 15% by integrating multi-layer noise filtration with a centralized data source-of-truth.</li>
