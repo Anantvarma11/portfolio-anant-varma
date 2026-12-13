@@ -34,7 +34,7 @@ const Overlay = () => {
           <p className="title-display" style={{ fontSize: '1.2rem', letterSpacing: '0.15em', color: 'var(--accent)', textAlign: 'center', margin: '0 auto' }}>
             AI/ML Engineer | Multi-Agent Systems | Generative AI
           </p>
-          <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', justifyContent: 'center', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+          <div className="hero-links" style={{ marginTop: '2rem', display: 'flex', gap: '1rem', justifyContent: 'center', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
             <a href="https://github.com/Anantvarma11" target="_blank" rel="noopener noreferrer">github</a> &bull;
             <a href="https://www.linkedin.com/in/anant-varma-379a6b287/" target="_blank" rel="noopener noreferrer">linkedin</a> &bull;
             <a href="mailto:anantvarma.work@gmail.com">anantvarma.work@gmail.com</a>
@@ -384,7 +384,7 @@ const Overlay = () => {
       <section className="section contact-section" id="contact">
         <div className="fade-in-text glass-card">
           <h2 className="title-display">Initialize Connection</h2>
-          <div style={{ display: 'flex', gap: '2rem', justifyContent: 'center', marginTop: '2rem' }}>
+          <div className="contact-links" style={{ display: 'flex', gap: '2rem', justifyContent: 'center', marginTop: '2rem' }}>
             <a href="https://github.com/Anantvarma11" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.5rem' }}>GitHub</a>
             <a href="mailto:anantvarma.work@gmail.com" style={{ fontSize: '1.5rem' }}>Email</a>
             <a href="https://www.linkedin.com/in/anant-varma-379a6b287/" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.5rem' }}>LinkedIn</a>
