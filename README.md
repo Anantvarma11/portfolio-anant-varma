@@ -1,16 +1,25 @@
-# React + Vite
+# Anant Varma — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio site for Anant Varma, an AI/ML engineer with a cybersecurity background. It presents experience, projects, patents, publications and contact details over an interactive 3D scene.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 and Vite
+- Three.js via React Three Fiber, Drei and postprocessing
+- GSAP and Lenis for scroll animation
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev      # start the dev server
+npm run build    # production build into dist/
+npm run preview  # serve the production build
+```
 
-## Expanding the Oxlint configuration
+## Layout
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `src/Scene.jsx` — the 3D background scene
+- `src/Overlay.jsx` — page content (summary, skills, experience, projects, patents, contact)
+- `src/App.jsx` — wires the scene, overlay and scroll animation together
+- `public/resume.pdf` — the downloadable resume

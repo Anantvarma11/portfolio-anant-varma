@@ -34,7 +34,7 @@ const Overlay = () => {
           <p className="title-display" style={{ fontSize: '1.2rem', letterSpacing: '0.15em', color: 'var(--accent)', textAlign: 'center', margin: '0 auto' }}>
             AI/ML Engineer | Multi-Agent Systems | Generative AI
           </p>
-          <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', justifyContent: 'center', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+          <div className="hero-links" style={{ marginTop: '2rem', display: 'flex', gap: '1rem', justifyContent: 'center', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
             <a href="https://github.com/Anantvarma11" target="_blank" rel="noopener noreferrer">github</a> &bull;
             <a href="https://www.linkedin.com/in/anant-varma-379a6b287/" target="_blank" rel="noopener noreferrer">linkedin</a> &bull;
             <a href="mailto:anantvarma.work@gmail.com">anantvarma.work@gmail.com</a>
@@ -48,31 +48,35 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 2. ABOUT */}
       <section className="section about-section" id="about">
         <div className="fade-in-text glass-card" style={{ maxWidth: '700px' }}>
           <h2 className="title-display">Professional Summary</h2>
           <p>
-            Final year B.Tech Cybersecurity student with 9+ months of industry experience architecting multi-agent AI systems and LLM-powered platforms across two U.S. remote internships.
+            Final year B.Tech Cybersecurity student with about one year of industry experience architecting multi-agent AI systems and LLM-powered platforms across three remote AI/ML internships, two of them with U.S. companies.
           </p>
           <p>
-            Co-inventor on 6 granted patents and registered designs (India & UK) across AI, IoT, and cybersecurity. Published an open-source Python security toolkit to PyPI. Seeking an AI/ML internship to apply hands-on skills in agentic workflows, RAG pipelines, and production-grade generative AI engineering.
+            Co-inventor on 6 granted patents and registered designs (India & UK) across AI, IoT, and cybersecurity. Built Sentinel-X, an open-source multi-agent Python security toolkit. Seeking an AI/ML internship to apply hands-on skills in agentic workflows, RAG pipelines, and production-grade generative AI engineering.
           </p>
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 3. SKILLS */}
       <section className="section skills-section" id="skills">
-        <div className="fade-in-text glass-card" style={{ marginLeft: 'auto', maxWidth: '600px' }}>
+        <div className="fade-in-text glass-card" style={{ marginLeft: 'auto', maxWidth: '900px' }}>
           <h2 className="title-display">Technical Skills</h2>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', textAlign: 'right' }}>
+          <div className="compact-grid skills-grid" style={{ textAlign: 'right' }}>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>AI / ML</h4>
-              <p style={{ margin: 0, fontSize: '0.9rem' }}>LangGraph, Google ADK, Multi-Agent Systems, RAG, Vector Databases, Embeddings, Prompt Engineering, PyTorch, TensorFlow, NLP, Agentic AI, n8n</p>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>LangGraph, Langflow, Google ADK, Multi-Agent Systems, RAG, Vector Databases, Embeddings, Prompt Engineering, PyTorch, TensorFlow, NLP, Agentic AI, n8n</p>
+            </div>
+            <div>
+              <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>LLMs</h4>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>Gemini, Claude, OpenAI GPT, Llama, Groq</p>
             </div>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Languages</h4>
@@ -80,11 +84,11 @@ const Overlay = () => {
             </div>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Frameworks</h4>
-              <p style={{ margin: 0, fontSize: '0.9rem' }}>FastAPI, React, Next.js 14/15, Express.js, Dash, Plotly, TailwindCSS</p>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>FastAPI, React, Next.js, Express.js, Dash, Plotly, TailwindCSS</p>
             </div>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Databases</h4>
-              <p style={{ margin: 0, fontSize: '0.9rem' }}>PostgreSQL, SQLite, Redis, Elasticsearch, Firebase, AstraDB (Vector DB), Prisma ORM</p>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>PostgreSQL, SQLite, Redis, Qdrant (Vector DB), AstraDB (Vector DB), Elasticsearch, Firebase, Prisma ORM</p>
             </div>
             <div>
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>DevOps</h4>
@@ -94,27 +98,46 @@ const Overlay = () => {
               <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Cybersecurity</h4>
               <p style={{ margin: 0, fontSize: '0.9rem' }}>Nmap, ClamAV, YARA, Burp Suite, Metasploit, Scapy</p>
             </div>
+            <div>
+              <h4 style={{ color: 'var(--accent)', marginBottom: '0.5rem' }}>Testing</h4>
+              <p style={{ margin: 0, fontSize: '0.9rem' }}>pytest, Vitest</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 4. EXPERIENCE */}
       <section className="section timeline-section" id="experience" style={{ alignItems: 'flex-start', paddingLeft: '5vw' }}>
         <div className="fade-in-text glass-card">
           <h2 className="title-display">Experience</h2>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '3rem', maxWidth: '800px' }}>
+          <div className="experience-list">
+
+            <div>
+              <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>
+                Full Stack Developer Intern{' '}
+                <span className="project-stack" style={{ marginLeft: '0.6rem', fontSize: '0.75rem', verticalAlign: 'middle', border: '1px solid var(--accent)', borderRadius: '999px', padding: '0.1rem 0.6rem' }}>AI &bull; Cybersecurity</span>
+              </h3>
+              <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>DataObserve &bull; Oct 2026 – Dec 2026 &bull; Houston, TX (Remote)</h4>
+              <ul className="elegant-list">
+                <li>Built DO SAFE, an enterprise cyber-risk platform, from zero to v1 by bringing open-source security tools together into one multi-tenant product on FastAPI (Python), React, TypeScript, PostgreSQL, Redis and Docker. It maps an organisation's assets, business services and crown jewels and ranks vulnerabilities by business impact.</li>
+                <li>CTEM (continuous threat exposure management): built scanner imports with deduplication, risk-based prioritisation with a "why this rank" explanation, and connectors that pull findings from cloud and vulnerability scanners.</li>
+                <li>TPRM (third-party risk management): built the first phase of a multi-tenant vendor risk engine covering vendor onboarding, assessments through a vendor portal, remediation, contracts and offboarding.</li>
+                <li>Enforced tenant isolation, role-based access, two-person approval for risk acceptance and an audit trail on every change, backed by automated unit and browser tests.</li>
+                <li>Helped migrate a live multi-agent backend from Langflow to LangGraph, built Chambers (users tag a specialist agent for an answer grounded in the shared conversation), and presented prototypes and pilots directly to clients.</li>
+              </ul>
+            </div>
 
             <div>
               <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>Founding AI Engineer Intern</h3>
               <h4 style={{ color: 'var(--accent)', fontWeight: 'normal', marginBottom: '1rem' }}>Unimind &bull; Jun 2026 – Aug 2026 &bull; Remote</h4>
               <ul className="elegant-list">
-                <li>Founding engineering team member contributing to the development of Arka, an AI-powered call fraud detection platform.</li>
-                <li>Building scalable backend services with Python, FastAPI, WebSockets, Redis, PostgreSQL, and Docker.</li>
-                <li>Developing AI pipelines using Gemini LLM, Llama, Groq Whisper STT, Sarvam, ElevenLabs TTS, and Qdrant.</li>
-                <li>Implementing fraud detection, intent analysis, semantic search, and risk scoring for real-time voice applications.</li>
-                <li>Collaborating closely with the founding team to design, build, and iterate on core product features.</li>
+                <li>Founding engineering team member who contributed to the development of Arka, an AI-powered call fraud detection platform.</li>
+                <li>Built scalable backend services with Python, FastAPI, WebSockets, Redis, PostgreSQL, and Docker.</li>
+                <li>Developed AI pipelines using Gemini LLM, Llama, Groq Whisper STT, Sarvam, ElevenLabs TTS, and Qdrant.</li>
+                <li>Implemented fraud detection, intent analysis, semantic search, and risk scoring for real-time voice applications.</li>
+                <li>Collaborated closely with the founding team to design, build, and iterate on core product features.</li>
               </ul>
             </div>
 
@@ -150,14 +173,14 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* EDUCATION & PUBLICATIONS */}
       <section className="section about-section" id="education" style={{ alignItems: 'flex-start', paddingLeft: '5vw' }}>
-        <div className="fade-in-text glass-card" style={{ maxWidth: '800px' }}>
+        <div className="fade-in-text glass-card" style={{ maxWidth: '1000px' }}>
           <h2 className="title-display">Education & Publications</h2>
-
-          <div style={{ marginBottom: '2.5rem' }}>
+          <div className="compact-grid">
+          <div>
             <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>B.Tech CSE — Cybersecurity Specialization</h3>
             <h4 style={{ color: 'var(--accent)', fontWeight: 'normal' }}>VIT Bhopal University &bull; 2023–2027</h4>
           </div>
@@ -169,19 +192,20 @@ const Overlay = () => {
               Presented paper entitled: <strong>"IoT-Enabled Stress Monitoring Using a Hybrid Ensemble Learning and 1D-CNN for Continuous Health Tracking"</strong>.
             </p>
           </div>
+          </div>
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* HACKATHONS */}
       <section className="section skills-section" id="hackathons" style={{ alignItems: 'flex-end', paddingRight: '5vw' }}>
-        <div className="fade-in-text glass-card" style={{ maxWidth: '800px', textAlign: 'right' }}>
+        <div className="fade-in-text glass-card" style={{ maxWidth: '1100px', textAlign: 'right' }}>
           <h2 className="title-display">Hackathons & Awards</h2>
-
-          <div style={{ marginBottom: '2.5rem' }}>
+          <div className="compact-grid" style={{ textAlign: 'left' }}>
+          <div>
             <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>Johns Hopkins Health Hackathon</h3>
-            <ul className="elegant-list" style={{ textAlign: 'left', direction: 'ltr', display: 'inline-block' }}>
+            <ul className="elegant-list" style={{ textAlign: 'left', direction: 'ltr' }}>
               <li>Built a low-cost IoT-enabled heart rate monitoring solution using PPG sensors and ESP32.</li>
               <li>Integrated real-time alert system with web/mobile dashboards for abnormal readings using Wi-Fi/Bluetooth communication.</li>
               <li>Developed in C++ (Arduino IDE), focusing on cost-efficiency and remote monitoring for resource-limited environments.</li>
@@ -190,22 +214,23 @@ const Overlay = () => {
 
           <div>
             <h3 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>MP Police Hackathon</h3>
-            <ul className="elegant-list" style={{ textAlign: 'left', direction: 'ltr', display: 'inline-block' }}>
+            <ul className="elegant-list" style={{ textAlign: 'left', direction: 'ltr' }}>
               <li>Created a Gamified Traffic Awareness & Reward System using Unity & Firebase.</li>
               <li>Designed interactive traffic scenarios and quizzes, incentivized via points-to-cash rewards using wallet/coupon APIs.</li>
               <li>Enhanced public engagement with traffic safety, making rule-learning interactive and rewarding.</li>
             </ul>
           </div>
         </div>
+        </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* CERTIFICATIONS */}
       <section className="section about-section" id="certifications" style={{ alignItems: 'flex-start', paddingLeft: '5vw' }}>
         <div className="fade-in-text glass-card">
           <h2 className="title-display">Certifications</h2>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+          <div className="compact-grid cert-grid">
             <a href="https://www.credly.com/badges/89594f5c-ba29-406f-be22-d17fb3f80bac" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.2rem' }}>Credly Verified Certification ↗</a>
             <a href="https://coursera.org/share/4656ab70de6950e9dc2c64af820ff646" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.2rem' }}>Coursera Verified Certification ↗</a>
             <a href="https://coursera.org/share/a96d1abd30d749283aa6827e2a7fe3cf" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.2rem' }}>Coursera Verified Certification ↗</a>
@@ -214,39 +239,47 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 5. PROJECTS */}
       <section className="section projects-section" id="projects">
-        <div className="fade-in-text glass-card">
+        <div className="fade-in-text glass-card wide-card">
           <h2 className="title-display" style={{ marginBottom: '2rem' }}>Key Projects</h2>
+          <div className="projects-grid">
+
+          <div className="project-block flagship">
+            <h3>Atlas Hotels</h3>
+            <p style={{ color: '#ccc' }}>
+              Entity-resolution pipeline that merges duplicate hotel and room records from multiple supplier feeds into one canonical layer with source provenance and match confidence. Uses FastEmbed embeddings with geo-filtered candidate search, weighted scoring with guard-rails, one-to-one graph matching in NetworkX, and a narrow, cached LLM pass only for ambiguous pairs. Served through a read-only FastAPI API and a React/TypeScript UI, backed by 46 tests.
+            </p>
+            <div className="project-stack">Python &bull; FastAPI &bull; FastEmbed &bull; NetworkX &bull; React &bull; TypeScript &bull; Docker</div>
+            <div style={{ display: 'flex', gap: '1.5rem', marginTop: '0.8rem', fontSize: '0.95rem' }}>
+              <a href="https://atlas-hotels.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+              <a href="https://github.com/Anantvarma11/atlas-hotels" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </div>
 
           <div className="project-block flagship">
             <h3>Sentinel-X</h3>
-            <p style={{ maxWidth: '800px', fontSize: '1.1rem', color: '#ccc' }}>
-              Engineered a local-first cybersecurity platform integrating a 6-agent AI system with real-world security tools (Nmap, ClamAV, YARA); packaged and published as an open-source Python library on PyPI. Built a multi-provider LLM layer with streaming, session memory, and provider failover.
+            <p style={{ color: '#ccc' }}>
+              Engineered a local-first cybersecurity platform integrating a 6-agent AI system with real-world security tools (Nmap, ClamAV, YARA), packaged as an open-source Python library. Built a multi-provider LLM layer with streaming, session memory, and provider failover.
             </p>
             <div className="project-stack">Python &bull; LangGraph &bull; Claude/GPT &bull; Nmap &bull; Docker</div>
           </div>
 
-          <div className="project-block flagship">
-            <h3>Data-Medic (Ideation)</h3>
-            <p style={{ maxWidth: '800px', fontSize: '1.1rem', color: '#ccc' }}>
-              An adaptive, LLM-powered data engineering co-pilot orchestrator that autonomously detects pipeline failures and schema drift, diagnosing root causes and deploying fixes via dbt/Airflow.
-            </p>
-            <div className="project-stack">Python &bull; dbt &bull; Airflow &bull; Neo4j &bull; LLM</div>
+          <div className="project-block">
+            <h3>Pairwise AI</h3>
+            <p>Next.js/TypeScript multi-agent system that turns public profiles into evidence-grounded persona agents and runs simulated conversations between them. A critic agent filters ungrounded claims, a grounding judge audits each conversation for hallucinations, and pairs are ranked by z-score-normalised blended scores. Supports Cerebras and OpenRouter with a deterministic fallback, covered by 41 tests.</p>
+            <div className="project-stack">Next.js &bull; TypeScript &bull; Multi-Agent LLM &bull; Cerebras &bull; OpenRouter &bull; Vitest</div>
+            <div style={{ marginTop: '0.8rem', fontSize: '0.95rem' }}>
+              <a href="https://github.com/Anantvarma11/assignment-ai-intern" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
           </div>
 
           <div className="project-block">
             <h3>AI Support Desk</h3>
-            <p>End-to-End Enterprise Support Desk System with automated ticket classification, vector retrieval for past resolutions, and multi-agent routing workflows.</p>
-            <div className="project-stack">FastAPI &bull; OpenAI &bull; LangChain &bull; Qdrant &bull; React</div>
-          </div>
-
-          <div className="project-block">
-            <h3>Personalized Mental Health AI (Ideation)</h3>
-            <p>Generative AI support system offering emotion-aware empathetic responses, mood tracking, and adaptive privacy-first coping strategies for personalized mental health care.</p>
-            <div className="project-stack">Generative AI &bull; LLM &bull; Privacy-First</div>
+            <p>Full-stack AI support platform: a Gemini 2.5 Flash assistant chats with users, classifies each issue's severity, auto-tags it, and opens a Zammad ticket through its REST API when a human is needed. Includes a webhook API, live health monitoring, and Docker Compose deployment.</p>
+            <div className="project-stack">FastAPI &bull; Gemini 2.5 Flash &bull; Zammad &bull; React &bull; Docker</div>
           </div>
 
           <div className="project-block">
@@ -300,17 +333,18 @@ const Overlay = () => {
           </div>
 
         </div>
+        </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 6. PATENTS & IP */}
       <section className="section timeline-section" id="patents" style={{ alignItems: 'flex-end', paddingRight: '5vw' }}>
-        <div className="fade-in-text glass-card">
+        <div className="fade-in-text glass-card wide-card">
           <h2 className="title-display">Patents & Intellectual Property</h2>
           <p style={{ color: 'var(--text-muted)', marginBottom: '2rem' }}>Co-inventor on 2 granted patents (India) and 4 registered designs (UK & India):</p>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem', maxWidth: '800px', textAlign: 'right' }}>
+          <div className="compact-grid patents-grid" style={{ textAlign: 'right' }}>
             <div>
               <h4 style={{ color: '#fff', fontSize: '1.1rem' }}>An Intelligent Security-Aware 6G-Enabled IoT Architecture Using Machine Learning for Cloud-Based Smart Cities</h4>
               <div style={{ color: 'var(--accent)', fontSize: '0.8rem', marginBottom: '0.5rem' }}>Utility Patent (India) &bull; Published Mar 2026 (App No. 202631008090 A)</div>
@@ -344,13 +378,13 @@ const Overlay = () => {
         </div>
       </section>
 
-      <div style={{ height: '40vh' }}></div>
+      <div className="section-spacer"></div>
 
       {/* 7. CONTACT */}
       <section className="section contact-section" id="contact">
         <div className="fade-in-text glass-card">
           <h2 className="title-display">Initialize Connection</h2>
-          <div style={{ display: 'flex', gap: '2rem', justifyContent: 'center', marginTop: '2rem' }}>
+          <div className="contact-links" style={{ display: 'flex', gap: '2rem', justifyContent: 'center', marginTop: '2rem' }}>
             <a href="https://github.com/Anantvarma11" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.5rem' }}>GitHub</a>
             <a href="mailto:anantvarma.work@gmail.com" style={{ fontSize: '1.5rem' }}>Email</a>
             <a href="https://www.linkedin.com/in/anant-varma-379a6b287/" target="_blank" rel="noopener noreferrer" style={{ fontSize: '1.5rem' }}>LinkedIn</a>
